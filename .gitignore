@@ -1,0 +1,11 @@
+# dependencies
+node_modules/
+
+# env / secrets
+.env
+
+# build output
+dist/
+
+# OS / editor
+.DS_Store
